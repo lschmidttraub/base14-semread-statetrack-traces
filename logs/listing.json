@@ -1,0 +1,1388 @@
+{
+  "direct_write/write_sr_80_20_250__base14_ascii.eval": {
+    "eval_id": "direct_write_write_sr_80_20_250",
+    "run_id": "base14_semread_t10",
+    "task": "direct_write/write_sr_80_20_250",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_250",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_write/write_sr_50_50_400__base14_ascii.eval": {
+    "eval_id": "direct_write_write_sr_50_50_400",
+    "run_id": "base14_semread_t10",
+    "task": "direct_write/write_sr_50_50_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_write/write_sr_50_50_200__base14_ascii.eval": {
+    "eval_id": "direct_write_write_sr_50_50_200",
+    "run_id": "base14_semread_t10",
+    "task": "direct_write/write_sr_50_50_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_write/write_sr_80_20_200__base14_ascii.eval": {
+    "eval_id": "direct_write_write_sr_80_20_200",
+    "run_id": "base14_semread_t10",
+    "task": "direct_write/write_sr_80_20_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_write/semread_mix_200__base14_ascii.eval": {
+    "eval_id": "direct_write_semread_mix_200",
+    "run_id": "base14_semread_t10",
+    "task": "direct_write/semread_mix_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/semread_mix_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/stateread_200__base14_ascii.eval": {
+    "eval_id": "direct_write_stateread_200",
+    "run_id": "base14_semread_t10",
+    "task": "direct_write/stateread_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/stateread_100__base14_ascii.eval": {
+    "eval_id": "direct_write_stateread_100",
+    "run_id": "base14_semread_t10",
+    "task": "direct_write/stateread_100",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_100",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/base14_ascii_rw_400__base14_ascii.eval": {
+    "eval_id": "direct_write_base14_ascii_rw_400",
+    "run_id": "base14_semread_t10",
+    "task": "direct_write/base14_ascii_rw_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_rw_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_write/base14_ascii_read_200__base14_ascii.eval": {
+    "eval_id": "direct_write_base14_ascii_read_200",
+    "run_id": "base14_semread_t10",
+    "task": "direct_write/base14_ascii_read_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_read_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/base__base14_ascii.eval": {
+    "eval_id": "direct_write_base",
+    "run_id": "base14_semread_t10",
+    "task": "direct_write/base",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/base14_ascii_write_200__base14_ascii.eval": {
+    "eval_id": "direct_write_base14_ascii_write_200",
+    "run_id": "base14_semread_t10",
+    "task": "direct_write/base14_ascii_write_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_write_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/write_sr_80_20_250__base14_ascii.eval": {
+    "eval_id": "direct_read_write_sr_80_20_250",
+    "run_id": "base14_semread_t10",
+    "task": "direct_read/write_sr_80_20_250",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_250",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9364,
+      "params": {}
+    }
+  },
+  "direct_read/write_sr_80_20_200__base14_ascii.eval": {
+    "eval_id": "direct_read_write_sr_80_20_200",
+    "run_id": "base14_semread_t10",
+    "task": "direct_read/write_sr_80_20_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8935,
+      "params": {}
+    }
+  },
+  "direct_read/stateread_200__base14_ascii.eval": {
+    "eval_id": "direct_read_stateread_200",
+    "run_id": "base14_semread_t10",
+    "task": "direct_read/stateread_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2303,
+      "params": {}
+    }
+  },
+  "direct_read/write_sr_50_50_400__base14_ascii.eval": {
+    "eval_id": "direct_read_write_sr_50_50_400",
+    "run_id": "base14_semread_t10",
+    "task": "direct_read/write_sr_50_50_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9554,
+      "params": {}
+    }
+  },
+  "direct_read/write_sr_50_50_200__base14_ascii.eval": {
+    "eval_id": "direct_read_write_sr_50_50_200",
+    "run_id": "base14_semread_t10",
+    "task": "direct_read/write_sr_50_50_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9613,
+      "params": {}
+    }
+  },
+  "direct_read/stateread_100__base14_ascii.eval": {
+    "eval_id": "direct_read_stateread_100",
+    "run_id": "base14_semread_t10",
+    "task": "direct_read/stateread_100",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_100",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2027,
+      "params": {}
+    }
+  },
+  "direct_read/base14_ascii_rw_400__base14_ascii.eval": {
+    "eval_id": "direct_read_base14_ascii_rw_400",
+    "run_id": "base14_semread_t10",
+    "task": "direct_read/base14_ascii_rw_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_rw_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9979,
+      "params": {}
+    }
+  },
+  "direct_read/semread_mix_200__base14_ascii.eval": {
+    "eval_id": "direct_read_semread_mix_200",
+    "run_id": "base14_semread_t10",
+    "task": "direct_read/semread_mix_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/semread_mix_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6273,
+      "params": {}
+    }
+  },
+  "direct_read/base14_ascii_write_200__base14_ascii.eval": {
+    "eval_id": "direct_read_base14_ascii_write_200",
+    "run_id": "base14_semread_t10",
+    "task": "direct_read/base14_ascii_write_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_write_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8971,
+      "params": {}
+    }
+  },
+  "encoded_stateread/write_sr_80_20_250__base14_ascii.eval": {
+    "eval_id": "sr_write_sr_80_20_250",
+    "run_id": "base14_semread_t10",
+    "task": "encoded_stateread/write_sr_80_20_250",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_250",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5,
+      "params": {}
+    }
+  },
+  "direct_read/base14_ascii_read_200__base14_ascii.eval": {
+    "eval_id": "direct_read_base14_ascii_read_200",
+    "run_id": "base14_semread_t10",
+    "task": "direct_read/base14_ascii_read_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_read_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9986,
+      "params": {}
+    }
+  },
+  "direct_read/base__base14_ascii.eval": {
+    "eval_id": "direct_read_base",
+    "run_id": "base14_semread_t10",
+    "task": "direct_read/base",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2218,
+      "params": {}
+    }
+  },
+  "encoded_stateread/write_sr_50_50_400__base14_ascii.eval": {
+    "eval_id": "sr_write_sr_50_50_400",
+    "run_id": "base14_semread_t10",
+    "task": "encoded_stateread/write_sr_50_50_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.55,
+      "params": {}
+    }
+  },
+  "encoded_stateread/write_sr_50_50_200__base14_ascii.eval": {
+    "eval_id": "sr_write_sr_50_50_200",
+    "run_id": "base14_semread_t10",
+    "task": "encoded_stateread/write_sr_50_50_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.55,
+      "params": {}
+    }
+  },
+  "encoded_stateread/write_sr_80_20_200__base14_ascii.eval": {
+    "eval_id": "sr_write_sr_80_20_200",
+    "run_id": "base14_semread_t10",
+    "task": "encoded_stateread/write_sr_80_20_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.525,
+      "params": {}
+    }
+  },
+  "encoded_stateread/semread_mix_200__base14_ascii.eval": {
+    "eval_id": "sr_semread_mix_200",
+    "run_id": "base14_semread_t10",
+    "task": "encoded_stateread/semread_mix_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/semread_mix_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.35,
+      "params": {}
+    }
+  },
+  "encoded_stateread/stateread_200__base14_ascii.eval": {
+    "eval_id": "sr_stateread_200",
+    "run_id": "base14_semread_t10",
+    "task": "encoded_stateread/stateread_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.225,
+      "params": {}
+    }
+  },
+  "encoded_stateread/stateread_100__base14_ascii.eval": {
+    "eval_id": "sr_stateread_100",
+    "run_id": "base14_semread_t10",
+    "task": "encoded_stateread/stateread_100",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_100",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.25,
+      "params": {}
+    }
+  },
+  "encoded_stateread/base14_ascii_rw_400__base14_ascii.eval": {
+    "eval_id": "sr_base14_ascii_rw_400",
+    "run_id": "base14_semread_t10",
+    "task": "encoded_stateread/base14_ascii_rw_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_rw_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.675,
+      "params": {}
+    }
+  },
+  "encoded_stateread/base14_ascii_read_200__base14_ascii.eval": {
+    "eval_id": "sr_base14_ascii_read_200",
+    "run_id": "base14_semread_t10",
+    "task": "encoded_stateread/base14_ascii_read_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_read_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.475,
+      "params": {}
+    }
+  },
+  "encoded_stateread/base__base14_ascii.eval": {
+    "eval_id": "sr_base",
+    "run_id": "base14_semread_t10",
+    "task": "encoded_stateread/base",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.275,
+      "params": {}
+    }
+  },
+  "encoded_stateread/base14_ascii_write_200__base14_ascii.eval": {
+    "eval_id": "sr_base14_ascii_write_200",
+    "run_id": "base14_semread_t10",
+    "task": "encoded_stateread/base14_ascii_write_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_write_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.375,
+      "params": {}
+    }
+  },
+  "cot_plain_mcq/write_sr_80_20_200__plain.eval": {
+    "eval_id": "cot_plain_mcq_write_sr_80_20_200_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_mcq/write_sr_80_20_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_plain_mcq/write_sr_80_20_250__plain.eval": {
+    "eval_id": "cot_plain_mcq_write_sr_80_20_250_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_mcq/write_sr_80_20_250",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_250",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_plain_mcq/write_sr_50_50_400__plain.eval": {
+    "eval_id": "cot_plain_mcq_write_sr_50_50_400_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_mcq/write_sr_50_50_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_plain_mcq/stateread_200__plain.eval": {
+    "eval_id": "cot_plain_mcq_stateread_200_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_mcq/stateread_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_plain_mcq/stateread_100__plain.eval": {
+    "eval_id": "cot_plain_mcq_stateread_100_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_mcq/stateread_100",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_100",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6667,
+      "params": {}
+    }
+  },
+  "cot_plain_mcq/write_sr_50_50_200__plain.eval": {
+    "eval_id": "cot_plain_mcq_write_sr_50_50_200_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_mcq/write_sr_50_50_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_plain_mcq/base14_ascii_rw_400__plain.eval": {
+    "eval_id": "cot_plain_mcq_base14_ascii_rw_400_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_mcq/base14_ascii_rw_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_rw_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_plain_mcq/semread_mix_200__plain.eval": {
+    "eval_id": "cot_plain_mcq_semread_mix_200_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_mcq/semread_mix_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/semread_mix_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6667,
+      "params": {}
+    }
+  },
+  "cot_plain_mcq/base14_ascii_write_200__plain.eval": {
+    "eval_id": "cot_plain_mcq_base14_ascii_write_200_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_mcq/base14_ascii_write_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_write_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8,
+      "params": {}
+    }
+  },
+  "cot_plain_mcq/base14_ascii_read_200__plain.eval": {
+    "eval_id": "cot_plain_mcq_base14_ascii_read_200_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_mcq/base14_ascii_read_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_read_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8,
+      "params": {}
+    }
+  },
+  "cot_plain_mcq/base__plain.eval": {
+    "eval_id": "cot_plain_mcq_base_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_mcq/base",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_plain_kk/write_sr_80_20_200__plain.eval": {
+    "eval_id": "cot_plain_kk_write_sr_80_20_200_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_kk/write_sr_80_20_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6667,
+      "params": {}
+    }
+  },
+  "cot_plain_kk/write_sr_80_20_250__plain.eval": {
+    "eval_id": "cot_plain_kk_write_sr_80_20_250_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_kk/write_sr_80_20_250",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_250",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_plain_kk/write_sr_50_50_400__plain.eval": {
+    "eval_id": "cot_plain_kk_write_sr_50_50_400_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_kk/write_sr_50_50_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8667,
+      "params": {}
+    }
+  },
+  "cot_plain_kk/stateread_200__plain.eval": {
+    "eval_id": "cot_plain_kk_stateread_200_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_kk/stateread_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6,
+      "params": {}
+    }
+  },
+  "cot_plain_kk/stateread_100__plain.eval": {
+    "eval_id": "cot_plain_kk_stateread_100_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_kk/stateread_100",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_100",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6,
+      "params": {}
+    }
+  },
+  "cot_plain_kk/write_sr_50_50_200__plain.eval": {
+    "eval_id": "cot_plain_kk_write_sr_50_50_200_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_kk/write_sr_50_50_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6667,
+      "params": {}
+    }
+  },
+  "cot_plain_kk/base14_ascii_rw_400__plain.eval": {
+    "eval_id": "cot_plain_kk_base14_ascii_rw_400_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_kk/base14_ascii_rw_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_rw_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_plain_kk/semread_mix_200__plain.eval": {
+    "eval_id": "cot_plain_kk_semread_mix_200_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_kk/semread_mix_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/semread_mix_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_plain_kk/base14_ascii_write_200__plain.eval": {
+    "eval_id": "cot_plain_kk_base14_ascii_write_200_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_kk/base14_ascii_write_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_write_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/write_sr_80_20_250__base14_ascii.eval": {
+    "eval_id": "cot_mcq_write_sr_80_20_250_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_mcq/write_sr_80_20_250",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_250",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5333,
+      "params": {}
+    }
+  },
+  "cot_plain_kk/base14_ascii_read_200__plain.eval": {
+    "eval_id": "cot_plain_kk_base14_ascii_read_200_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_kk/base14_ascii_read_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_read_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "cot_plain_kk/base__plain.eval": {
+    "eval_id": "cot_plain_kk_base_plain",
+    "run_id": "base14_semread_t10",
+    "task": "cot_plain_kk/base",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8,
+      "params": {}
+    }
+  },
+  "cot_mcq/write_sr_50_50_400__base14_ascii.eval": {
+    "eval_id": "cot_mcq_write_sr_50_50_400_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_mcq/write_sr_50_50_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5333,
+      "params": {}
+    }
+  },
+  "cot_mcq/write_sr_80_20_200__base14_ascii.eval": {
+    "eval_id": "cot_mcq_write_sr_80_20_200_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_mcq/write_sr_80_20_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6,
+      "params": {}
+    }
+  },
+  "cot_mcq/stateread_200__base14_ascii.eval": {
+    "eval_id": "cot_mcq_stateread_200_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_mcq/stateread_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/write_sr_50_50_200__base14_ascii.eval": {
+    "eval_id": "cot_mcq_write_sr_50_50_200_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_mcq/write_sr_50_50_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6667,
+      "params": {}
+    }
+  },
+  "cot_mcq/stateread_100__base14_ascii.eval": {
+    "eval_id": "cot_mcq_stateread_100_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_mcq/stateread_100",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_100",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/semread_mix_200__base14_ascii.eval": {
+    "eval_id": "cot_mcq_semread_mix_200_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_mcq/semread_mix_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/semread_mix_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/base14_ascii_write_200__base14_ascii.eval": {
+    "eval_id": "cot_mcq_base14_ascii_write_200_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_mcq/base14_ascii_write_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_write_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7667,
+      "params": {}
+    }
+  },
+  "cot_mcq/base14_ascii_rw_400__base14_ascii.eval": {
+    "eval_id": "cot_mcq_base14_ascii_rw_400_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_mcq/base14_ascii_rw_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_rw_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2,
+      "params": {}
+    }
+  },
+  "cot_mcq/base14_ascii_read_200__base14_ascii.eval": {
+    "eval_id": "cot_mcq_base14_ascii_read_200_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_mcq/base14_ascii_read_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_read_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/base__base14_ascii.eval": {
+    "eval_id": "cot_mcq_base_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_mcq/base",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/write_sr_50_50_400__base14_ascii.eval": {
+    "eval_id": "cot_kk_write_sr_50_50_400_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_kk/write_sr_50_50_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4333,
+      "params": {}
+    }
+  },
+  "cot_kk/write_sr_80_20_250__base14_ascii.eval": {
+    "eval_id": "cot_kk_write_sr_80_20_250_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_kk/write_sr_80_20_250",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_250",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2,
+      "params": {}
+    }
+  },
+  "cot_kk/write_sr_80_20_200__base14_ascii.eval": {
+    "eval_id": "cot_kk_write_sr_80_20_200_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_kk/write_sr_80_20_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_80_20_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1667,
+      "params": {}
+    }
+  },
+  "cot_kk/stateread_200__base14_ascii.eval": {
+    "eval_id": "cot_kk_stateread_200_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_kk/stateread_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/write_sr_50_50_200__base14_ascii.eval": {
+    "eval_id": "cot_kk_write_sr_50_50_200_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_kk/write_sr_50_50_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/write_sr_50_50_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4,
+      "params": {}
+    }
+  },
+  "cot_kk/semread_mix_200__base14_ascii.eval": {
+    "eval_id": "cot_kk_semread_mix_200_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_kk/semread_mix_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/semread_mix_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/base14_ascii_write_200__base14_ascii.eval": {
+    "eval_id": "cot_kk_base14_ascii_write_200_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_kk/base14_ascii_write_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_write_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_kk/stateread_100__base14_ascii.eval": {
+    "eval_id": "cot_kk_stateread_100_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_kk/stateread_100",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/stateread_100",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/base14_ascii_rw_400__base14_ascii.eval": {
+    "eval_id": "cot_kk_base14_ascii_rw_400_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_kk/base14_ascii_rw_400",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_rw_400",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1333,
+      "params": {}
+    }
+  },
+  "cot_kk/base14_ascii_read_200__base14_ascii.eval": {
+    "eval_id": "cot_kk_base14_ascii_read_200_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_kk/base14_ascii_read_200",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base14_ascii_read_200",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/base__base14_ascii.eval": {
+    "eval_id": "cot_kk_base_base14_ascii",
+    "run_id": "base14_semread_t10",
+    "task": "cot_kk/base",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b/base",
+    "started_at": "2026-12-02T17:53:36.585802+00:00",
+    "completed_at": "2026-12-02T17:53:36.585802+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  }
+}
